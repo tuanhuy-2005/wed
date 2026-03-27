@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khám Phá Nha Trang - Hòn Ngọc Biển Đông</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQA8wMBIgACEQEDEQH/xAAbAAABBQEBAAAAAAAAAAAAAAAEAAIDBQYBB//EAEAQAAIBAwIDBQYFAgQFBAMAAAECAwAEERIhBTFBEyJRYXEGFDKBkaEjQrHB0VJyFWLh8BYkM4LxkpOiwjVDY//EABoBAAMBAQEBAAAAAAAAAAAAAAECAwQABQb/xAAsEQACAgEDBAECBQUAAAAAAAAAAQIRAxIhMQQTQVEUIjIjYXGBoQUzQlKR/9oADAMBAAIRAxEAPwArtJd8tnPgahYEnOK0NnBYJDmXUZP7TRIsOH3WnDaTnoedfRPq4RdNHyi6DLOP3L/pkyu/KlpNayf2cDDNuwx570LJ7PSR7scjrgE00etxPyJL+m9RHmJncEdKcPLNaEcDEgX3dZHbrnah5OGSRyFVjYkeVMuqxy4ZKXRZo8oCtg1uFlR8PnYAVoeHcanZtDsMY3JNAwcEvZSCkBGfFsVe2HDY7NeyuIVaXnlqx9XlwtfVuz0uhw9RGW2yLU3MU9rhCSSOZGKyPFPdyxTW7MNgWPKrnjCXyp3ECRY/J1rPPGSe8Dk881Do8aX1WauuyutFECxDkDtRq3Fx2QhEhCDkBUawE8qmjiwcHat02nyYMSlHjYaQ8nxkt5mkIT1onTjZamt4mGGJ5nlUnNJFlC3uBiMk7YxUupgMAHFaG0isYlJkxIXG4I5UHciEy4gTSvnvUFn1OqND6ZxV2VqK2MdKIERIwT9KlCD+mpo20DGkY866U/R0YewcQdQM1MGfkc0S91lQoSMDxC1xWQnLjIqTk3yiqilwRKD1p4DP8CmusVOyDFU/tZcSw8Pt0hkZA82G0nGRikchlEK4y1zZcOuJ41AkQKRqGcZIGcfOsJNxC+lCxy3s7ByuQTgHfyrolkdmDM5B55Y4xqoWTa5i7jE90jv7czU1k1L9ynb0y/YLuWmtJ4ewklTDkjQcAHatf7Lzz3XC1kuZHkk1kanxnG3hWU4tGe3iOB8WxL48K13sWi/4ID//AFbkcjpQUh9JcKtPValVdthmnrH61zmMonEXyohAK4kRqdI6k5DqI3BpVNpHhSpbHoyyX8Eg/FWMf5X51BbpbNKXePGo93Qag0k81zUkTGP4FHzFbHifgwrNHyi2i7IJiNmB6ZG1Pu3MVsS++/Oq0Xcw+HSP+2o5ppJxiZiw8MbVJYHdso+phVIfb3LKxzIoUHkDvVhE0EzdopPLGdVVeiHIxCABzCtzqWJ+yyIVwhOwPSqSxXwThn33DjL2Tn/mMnGykUZE7XCAMEJHgap/jYNIin7VOkpRg0UQGPCpSxvwXjmXkOuLn3bCSKcGqydbSV8ICpJyWxUk8k8/x4/imdmNu76+NVxw0rkjlya3wQTwIjZifUKb2ZonsgTsD86niSMKAV73jV+5SM/btgCxKDy3qZV8FooqudgPpSGPCkc7HWMiXIQjG5rqIGOTkVMMeFdxSOY6iMkKLsopuakMa53HxbDfG9cZFjBLOqgcy3+tdqDTGBGb9s0R7hLoDd3HrVHxP2jt+HzCEKbnu5cq6gL9dvuank9p7OGGJnusmVA3Zxd4p5bUsnPwNFQLhLQkjBXwO9UftrbGK3tQCCO2/Y0XDx7h0iB/f412yVLYYeooP2rlSWxs2jkVw0moENnbFTuV7lWoadjGQBjK2T1P61G6r7zFq0fl5j/MamtRqmI1nOo7Y86eY2NzFs35OS5/MalB1F/qUaua/Qm4yoWaFu6O+eYz0H81b+xF9NHPFaKUaJ2I0kbA+IqDjcBBh3K99tlHktSeycbjituMNk53xz2pFOx9FHomcHBKj5U4Af1io0VhCwkzq6GmIAcnUD44NGw0T5A604MKDMhjOQgZD1Jpz3EUEBnuXSJAMlmbAFCw0FZrtNVlZQyOCp5EYNKicZgW1dFrUglrokrRrkYtECP3Xbeu+6jGxqUS4p3beNd3JHduBALXzBp/YYFS9rS7Wu7kg9qBGI8V0LTu2pGXbJAwOprtbO0ROYxTxTFlST4GU/2nNO1qObKPU12s7QdwvWnBVxQs3ErG3YJNcxKx5AsN6Fl9obCNSYXaUg4wi7fWu+pnfSuS07JTXeyrPN7VqNQWAAnl+J+wFU9pxu8/4ga5kklkh72IlYhANI2A9c/Sm7c6FU8d7Gve9skuxatOgnJx2e+c/ShvaC5ez4bI0YkDyZVWQZ0nGdz09ayp4rFecbXiUcelo5AdDMPy+dT8e4zNxeGKL/DzEkc/aM4fJwBzIwPH7UXFpqzlNNOiutLieYFpGndkYaJTKwwTnPLY0NeSTyTOHnmYMRs0npXLMapwvxLnIDb4p1xC7XDaYmO45Cli6sbTqSQPxPaYYAUKnrnaobCI9udTd5c7YNT8ezBN3gRpjB3J8Kfa20qBJYZGw6gnV68sVpTbiqMU0u9JMbJD/wAywwpyTyBz4UvezHPODJ+EkigZPdUY3oq6WaYhxFCp5Yy4+exApJYASl+xhYl9R1tI2rA2zk70mTHJ+S2OcYogsbuOV27NwwAJJXlzq0t9MrwzRklSgxg75yaq7thFxPASOMBQQsYwBlD/AL5VZQXSLFGzGNe5vqbB+I/KvLyaoOl7PTg4y3/IJlheYMHeZu91Y+Vd4d2ljOk9vrEg6sS3SlFPBKW7ORW35KQcfD/FdEqQTRjstQY9MDpWlxXNE4tsufbHjdzBa29qGkUyqzSNDsSAOXlWVseJ3NlIzWktzGx2YFS5YehNXHtvPHc2VqUwQsi94Fg3wnbI3xtyrMXMae8HuD4F6Of0NGLVDNbmhsfaTikNxGryTyoXxiSMaSOp9Ki4rxKS/v2a7YuowVhG6AeQqnsoUW9hKxqCZiciI+HmauAga5kAdQQQd6Ett0PBJjI7gqgCMyKOSqSAKVCkDPX6ClSWVDouP3w+KOJ/UMMehxU/+P3PS2j9dZ/iqxQKcVwd6fu/keYsb9hMvGuKZzGbYjouCPual/4g4gFUe52oI5ntSR9MUDp3pMoxXd1B0Msv+IrjI/5aIeOGJP7Uy54/fyMTbxQgY5PsQfI75+1VwTO4Ga7gA77UFkQKkBXZ47eSapb0YzsgcqPsKavD+LOpD3Q07ZUysf2q2UEDbFP3GMBsmjLM2KsXsrLHh11aTrMWBIz3VmIVsgjcEVySO8WKRWZmkbBDCbkd8425bj6VZv2gGwf7UM4lbq/ocU0ZtnONbFZNHdusYNuCQCGJlG/ptSV+KIpjFnCysdh2o7vnR/ZyA8yP+4VJHE4yTMV/7xV9UqIrbwVZHF2T/wDGTlc5BR1bbPl0piX9xw6YTXdjImCVKrucHP8ANarhVpkiZrsR9AxlAz40ZdW9ncQ5a9hlPLHa8voKnLU9i8Eqs81HFYoXKMSUbUMAZwD+9WcnHe0ixDIpkbJkU7YBJ28PCrDinDbGElm93dFPiXx89qor/h9rIGe0eSJzzVF2z5Zqc8mSTpFe1FKx54wllJILmIxvpyO/kN6bVIeJBJoruW+EauxJhEmR6Y9elZVra8hkZ5UZiOrKWFEWt4GaN57cZCnGlctj0rPklkit1ZTG0mXXEeMe8yLLLECmynBIGAcGrmznzaQiTuuq4YFDscnmaobO8imDxsjM7tkAY5DngenWhZrSKNHVJ50UHk5OM+PlQxf1KMPpa4J5um1y1M1qSI8blXUhGBOFG2/rSe/tkOZJ4gD5bmskk0SWkiCVpnbCiMPjP71FZXNjC7GezckrpVWfJ9c1oXXa1sib6VLyXfvlvfcbcwhZAsY3II6AcvnVgvDbXicwW7tY3CoSCQduVUcb8PuRrsz7tPGAdYfOkAjIP+96v+G3/Do5Sq5e4clCOWnA32+VT+RVp8lljvkL4fw+z4UZpYIUgUoNbLnGzYH6mjHkEjhEYZGDgseR+VZ+/wDaM27C3SAlJ1wsgI8Qdvniof8AF0mkIhe5M+MMA+DgeXh50VNVbY9riJpOOvE/DYY49buZ1LAJqA7p8x0NVk8ReUsI5CMLuItX3zVdf8Vfs0S81QrEwZe0XWHyMDBx4Yrp4jE/4jRo+VG5T96opw03YUm5UkHxwN2wZFkDBnIIg8j1zVtZ2cbxQSTRsZSupiRjf0rOW/E7dgS9uiDffScHx3q3g41bARQxvEhVCoyDipucfDNEYS8oMmtLZZCNH60qdrE2JBLCcgbhqVLaHpgSh151Js2fEU1N/iGT411iOQO/WpmIHluVjOMEn+7FRte9NEYz1Muac8MTOdUan1qX3W1Kf9GPPpVFKCEamwIXsqE4e1Hlls108RfHeeIeaoxorsIV5RKPlTo1TJGjG3gKprh6E0S9giX8n5ZdY8exyR9TRS3Ejr/1pf8A2l/mioezQd3ST4cqlL4BwD50uuN8DaH7K1riXkpuWI8lFQStcv8AFBdfNwP2qzMmW3yPvUhJIGw+tFZd+BJY9uSjW3ldt7SX5yjFGxWe/etG9e0yPsaL7uoa8YHnir6Hgsk8UU0rqiuOm7AHzFVeaSJwwKTKSDh004I7S2WI90CQt3T9KmT2bnigzHPC2k8lJOfritdNZ20UuY0UbABsc9qjkhkj2iQAHwO36UnyZ+DT8SHkyD8JMChrhkZpdiu3L0HT51WzcDMcgEcjtGRqX8Mkjyydq2d9bysI2EpRWGnCn4Dnlv8AWqu44OlzEySSuwfBzJMT9KMpyyR5pgjjWJ7LYy01rbhlinjyAe86SjWfljH3qqv7DEWhEBBXvMcZB/y9cVpbjhUFiclu2A5KDk1CoVcNiOIZ+EjLfSo2/tkXqL3iY10WyVktrOd9SMCzMfi6YweXyri219caoYopOwJBy2QSfXB+2K2EgtWk+AygdcaTQslxNErLaFo056ZW1DNZ54JN/ho5Nf5Mw1yWt52iuDJFKDsNssPOuQzRs7CaE9n072D98/pVvxO1luHkklZWeQjUWI3qAWKgRGS3CNq0h0bIOeW1Uj07fkjLYgt5BDpMFoNJOrVJ8bb8geh+o8qtbC7Sdmhe1iU76GZ/izt3scvvQc3CpEkPYyowU6i0R2X1HSprNbG3M0sk7SSdJF2OR0HjmsvUYdH3MtjkmVXGJma791MXYpEBoVWYjPUZ5YJ3ziiOH9pLKYXnOgJpLY+H+3PSrK+tLS2uEup5UkWVdcmphqA8gOuRRMVtbxXSW6RR3naYPfkA7NNuhOM0jzw7elIOn6rBYL12mNubiSRDtkcgAQM4+R+VPvL54rjRZyvr5sqqGUj5dN/CuXnvFrcSR2vD7hrXT2YfAy53zjqRg7fOqNr94SrqGEmTq5g7Yo4o6lwO51sXp4pNaDUyOYnRkSIHBI/q8uf050IntAC4UWkMcYXS6BAxc+TZyPlVRJxCW6lbKhDKQCwHLf8Ak1AAGvIo4oyTpzgbljjnVo9NGrkJ3JcJl03G5SxKwwKPAB8D/wCdcqe3sEaFS3C7rPXkfviu1P8AA9FdGT/b+TbrJjbIqInB1DJFNOFXfnTGY4wCB6GtKMtk6MO8T06V0ygDbAqDOdyd64ZOhAx5iilZzZL2veHeFTSHtcYAzQiYkbC7/wBtTxoUBORy8aZ7C7nJA8QzqOD0qSOYYG4BPTFMEmpSHH3odnEZyCCP8xG1cmGg1iXZVx3jsMjNTaToIJyw6U3hUBED3VxkRN3YvM9SKFlncMQVJUHboPXNRU25bFdCrcJRhjDKQM+ZFWnDbm4jXRAzqB/mOMVUQXEXUhT10nNWKDKFoJ2YEb4FXc9jowSNLa36y6UuUcNnGsrlT8zREs/YJ8Iyo/KedZ5uLXSxIjLkcg4T9eYq04U097GwdETC/h4b48jG/wBPlU9SvcrvWxU8a428ZNvDEj7hmfmc1STX8lznWq789v5qzufZ/W7N70qtnLBgT+lch4Ckq599jb+0/wCtboZMMUYcmPNJ7FFIq4IJ05BBI2P1qskSS3cjWGUHd/D1rQcStILM9kjCfHxYcj9RVLdaZdWsaNeOXMGnyqOSNxFwuWOVMUcoIBz6miViaTGlSQfEUzhrJbzdnb2088+dyYiVH2q5uEZiBfTLCDv2an8T6CvO+RpelnodhSVorFsoyw1zwL5BCx+gFSzcCjnhzazqkjDnMnc/9Od6JcGGIm2iW3U/A8snef0XnTUs7+4mMgiMGRgmTCA/XlQlOUuHQVFLwVt17MvbaJJ1jyu7S28Q0nxyvMHzFVqcNge4CX9xA8ByRJECjL48tq1E9sYx2VxxGORhn8NZiwHlgDn86BaPh693vtP0KRsN/uT9qi46lu9wtLwjNcWs7ScQiPiiyRA4WNkGB5ZFAy3j28ximOkuQNWw7oPIeW1ai+4DMGW6u7MlWAKvEAj7dcGqRopo7gy2pjn8Iyu6+WDv9KTsNquSctjt5xBrjidtJDKY4oDiVQSe06DYeuDRlxw+241dM9rExZxpTSVQKTz2xyqinu83DxtHHBMseI5I3Px5BGRj/ZAoyyg4gJ0kinaUIwOuPHex86Xs5If22dqTBXtri3k9wnmUhJD+G+D4Yx88/WpOHRLZIs6hJZiBukeSnlRfFOJwPxAt7joJ59ooLMQd1G+3Og3RoQrcOkIiJK6HwGDeZz4fOrZZzyRSkqfkSKUXYWt/Ock3JXc7Mu/OlTzZWu3aWfEWfAy0cOVJ8Qc12k+HL1/BTv4vZoWDIclGA8t6ZqXVswHhkVxnbQAHbHWoC5K94fOtKdkGh8kuW3xny510u2g6lJXrkUOV17l2x4ipIXZDpGSPTeulNRDGNksYDMMNv4GrAY0ZJ3xjFCJpJydQbzxUk0mYyS3e8qzPK3LYsopA9zcKgOpWx4gU3htt75J2rYMIO6sNyKiSF2HaXB0jPw9TR0ExtxoVS6EbaOY+tGeXStMPJ0cdu2T3152rdnEGjjXkqchQ+Sp1ac5/pzU+UkXPasQPyutQyR4YYfGeiR7j55roNRVIo4jWfPdIIz1I5U6J3du9khdlKjkflQ7aon3BZfQlvvtRqE3CA27DUB/Rgj5UzybHKIpZL2SSEQIZpFbIymeX6etbvh893PdSPAbfskGWJZjvjfGeW9Y7hUtyZAqxc/8AqSdQK0M3FI4rRbWGNUiz+TbekedKVB0WQT3F6JmaWSJF6hE1MR60BLcTMNSRMeveVU3+uaPhuEw41lieWrG1VKcLTiDap2mYf0tJ3c/L9KsssXyLofgO7e4nx2/uQGNs5d/rRAtWuVMalO1BLKrRAaseBxXbDgK2jh41VcjA7oA/Umj7lzFjs+2MhG2jl06H5b4oSyOtgqFclIWeGUsAVl/OreFQ3fFbEE6pmWUDdLdO98zVpxNGbhsclwU7cPjzK45Z8tqzU91dQhmtYOX55F7vzFZZ4+49S5NMZtKh8N/dNl7GwEZ59tLu31NV17dTXJIu7t5D/Sp2FRXHFuJXB7GS5DatikAGP0qa3s7i3CuY+y1cnlXLfStGKSX3ckckX4GC/wBEIhjgiZc/E4yxPrXYru47XXCxiYdUXcelcubiG31RrB2rjfXq2J9BQay3NzKgthhh0QfxWlVXBnabLsv2SCTiUVxMX5ds5VfXHWqbiCW08jdnGoXO2nkPSraCK44jGbYCeaUHlrOB8ycUVbezN3FIpmthgb/ED8snbPrSRlGD3YzjKSoyElll4yFV1DAhj8S465oZeHG3leS2mmjJOVHTNbtPZ67cubgxW8Z20qoY/blT+IcDs7S0aT3llcf1jY/IU3ycV0xPjyqzK2fv88QS/t4pUz47keNDcX4ZZWsTXCyG3z4bgnwxzq1e00sGhcJJ0KvkH5VzVF2wg4nGnTEmMY9dxitkckGiDxzTMcJbgjKcXudPTDNSr0ZeB8PKgrMNJ5ZhQ/8A3rldrXsXtv0UuZVBKqcHyqL3g68SA+mD+1SrIog70u3gc0LbuwkJGTjfGo/rXl91NbF9HsOhTtVyDoIqcZyF1KfSobSM6SdLYPQjlRqQqFwy6T44rJPJvuy0YXwRw98+OOmK5MF3yWVvAU4I/dxnS3htQs4dXwRqHPOs1GM3J7FdDRK9yNAXd9tyBQ63CrKpYAb/AJia6iTNEXCgkbHlt60OjvqIZ0TxwgINXjUTqZaCb3lVVMasnvL4edQhix0uqy6esbb123spZogVdD4Fdj9afFwK47Qa30A7jv7Uy9hCYrVpyiCCVX54Zd6OsuGlb+C4mDRAKdROT3fPG1chnfh1opV2eTJB1kEfpVl7K30XE3uLfsFgdvhYtsT4Y5eNOkkrYPIZZ2dpw+9ea1OppF0suoHPmN6nnWA5KoVbVkq23zNV91dNw+X3e4SSBA++CSD5eYpXMJJWSKRlQrgEcmHT/wAUJPfgYJlgtiAwCMAM92obAxyy4dGiIb0DeHpQwdBkksp6nl+lNiuLeN0aSQFx31C4xqPI86SM7YaLuWJopAJW0K3LGcN5U+E+8SSEthFBy2cYA8a4ZZpEjcKMuo1JnBz4+Bqq42JI+Efg6iqzfi9Cq42Bppya4AlbBeLX0dzOqWw/CiGAT+Y9TQE4hMLG5OI8b70J2gIAJ5bDepEcOMfY0kcm5agC24gLVnPDbVnbGAVUZqVI+M8WU+9O0SH/APXgZPyo0FcY1YHgNqnguWgI7Nhj+noaOSXmHJ0IvhjuGcDS3jJmUNNjBz0qdbNc9mq9mo5aBij7e5WdFdOX6V2Qh8g/I1mXUTb3HeKK4I4bUIBsUI5EHFWCXEqgJKSR5npQUU4b8N9WscjzzUX+JxxymBVEj9RnOnzJ6VW9QjSRbowl1BGyyjJRjggfx9vSqXiXDr29QLJPGI1OQFQjHr/NTveIU1K+oKd5QdITxOetF2L+9LrSV9PQqNOfQ06k47oVq9ist7a14PASIWnvDuAd9XpVBfTC9eWKSwUyEklPiK/xWvu+Gq+e+8a9RGNKn+4fvTbeKOyURRwxqv8ASR8Xzqkctb8sSULVHnD8ITWdPaKPAScqVehST8M1nVaLnrmOlV/lP0S7C9nnMzaV0aNPkR/4p/C7WWaYLHnBIztsK5wiz98fDJkf24NaxIlsrdlTbGNxWHqepjhjojyTxwcnbGXcSKiKuBp54oS6cSRaC5Vl/NilcyGQHvEZ61VTSyQSd+QDcYYftWHEnk3ZsjSQSZTImBMA5JxjrXLnUIlR48+LagCaFjutchLJhf8AIakaYjJilbzya2xWkVuya2eFVKl5EJ56VFPbsG+GbLb/ABR6QfXGaGjkQw4IjY+XOuNHDOFZyc5wR1xRUtzqLKxidJERJM6zyXGPlkVYNPcQgpcI6YONckioD5L40Dw6OLsClussbKT3iRy8qnMyStqcHSO6QXBP151VtIFEFy4KmRlTHLUoZj9SMVY+x5kimF1KWjh7TByoYYx8R8PL/WpIeDwzRmaRxkfkQZ+tXlpbCO3SLTG6BSM6NsYB9DnenhByYsqQR7Vx9ukMhQGMj4slSD4HaqD2b4gbXiHul1Gi27gjdtmPTOeWxH1rWShLvhE8QBOFPZhTk4HLFYC5t1Wc3Tay2wwDjGD0PzP3ppR+rcEeDU30EcPaGWMqoJKgHIPpgHNVjRwz3AiW0Yao86ioH0yM/rVhaXLSRKrns2zszDVgeO1D3UeviEDTRsUZe72eSMDbceNSUUpDhllaySWYQBoY8EAaGYnf0zTo7b3V0BUazgSDcqT+9cTiMRttUy/hKwBULjQPPx5dKlt+xcKdSaVIKoVwRkDJx0qkkmJbRU8U9nY5Vabh66ZN2MB5N/af2rMtqRyrDGNvMeteguzK4VHDFdzjlgb4rK+1duI+IrOvwXKCQevI/wC/OsmWKjui+OV7FUH28akJCr51AWSNC8pwq75oWbitmMsWPLYdTQhqlwVbjHllxwq5MFxhjiJueeQq1S+tZUkZJl0R7s+dhXnFxxCW4Yh5NEZPLHSihxHt+ys4ovwF5qM98+eOnlTz6R/cxFnT2Re8Q4wbxyls5htgd58bt5DxoW3vJNJt1iIQnZeZPmxoqz4JcXuh5R2UQ5Z2IHgB0q6isLe0TQkWB/UadZoQVIVwlLdgFpZyIySXzhgd44ycLj+au4ZpCx93cBlGNDbUMFZFYNhkzyJ35c64qDT3WLINwTzSlc9QUqLaDimdriMhxtgDBPmP9aIZIriFjDICp5grt8xzBqqSRGcCQ522br13p8eqE9ssmlujjk3rXIDGNweQsSby6U+Ah1Y+YpUet84A7mPJTgfrSp9chdKMvwG3jSEuq97TT+IO3Zn0pUq8FtvLuFLYoZHYE4NQXPdjJHM1ylXpYOCbAYCYnJU0cB20ep+flSpVaXJyGjYYAA86ItIFnZtee6MjlXaVLHkqT2zs0ROcaTsABirjhKKtrLcsokkTcaxkUqVVgtxWXvB5vf7aYTogCAMuhdODnFTFvcOzjhAKSXKoFbkgOc6fDlSpVthwRkW/AoUjEix91UyygdM8x6VnfaWNX4hMPhOsAMvNRgcq7SoZOAR5AEPYLDjvsELa3JJ2yR8hRfAbqW9tXW5IcRsYxkff12FKlUigZdMYZ+zGG0GNFdhlgG571JAodonYZfBUtyJGOR8aVKigMEvo1jvX7PUoC6iocgMfMZpcagWbhDiVmYwAujbZz50qVTmkGJ5de3k7M2X7oz3elByEvgnmfCuUq1YklHYSW7JHQRuANwBnetBwp9cfwqMcsDFKlUM8nRbElZq+C3Ekw0yHOOvjR8yjGOlKlXkS5Ni4BsbEdKZGi6iuMjGd6VKtOMjIZrYOyg7a9P2J/aprdyNjhhkjBpUquIyV1UMQFAHhSpUqUB//2Q==" rel="stylesheet">
+    
+    <!-- Custom Configuration & Styles -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'sea-blue': '#0284c7',
+                        'teal-light': '#ccfbf1',
+                        'tropical-yellow': '#fef08a',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Scrollbar Styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #64748b; 
+        }
+
+        /* Hero Parallax */
+        .parallax-hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('https://mia.vn/media/uploads/blog-du-lich/kham_pha_tron_bo_anh_song_ao_nha_trang_cung_cuong_quoc_pham_dau_dau_cung_la_tien_canh_6-1625580119.jpg');
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        /* Fade-in Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Image Hover Effect Base */
+        .img-container {
+            overflow: hidden;
+            border-radius: 1rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        .img-container img {
+            transition: transform 0.7s ease;
+        }
+        .img-container:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Sticky Header Glassmorphism */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Navbar Links Hover Effect */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #0284c7;
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Mobile menu transition */
+        #mobile-menu {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover {
+    transition: all 0.3s ease;
+}
+.card-hover:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+    </style>
+    
+    <script>
+document.addEventListener("DOMContentLoaded", () => {
+    const reveals = document.querySelectorAll(".reveal");
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("active");
+            }
+        });
+    }, {
+        threshold: 0.2
+    });
+
+    reveals.forEach(el => observer.observe(el));
+});
+</script>
+<script>
+window.addEventListener("scroll", function() {
+    const nav = document.getElementById("navbar");
+
+    if (window.scrollY > 50) {
+        nav.classList.add("glass-nav");
+    } else {
+        nav.classList.remove("glass-nav");
+    }
+});
+</script>
+</head>
+<body class="bg-slate-50 text-gray-800 antialiased">
+<div class="reveal"></div>
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-transparent py-5" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center relative z-20">
+            <!-- Logo -->
+            <div class="text-3xl font-extrabold tracking-tight transition-colors duration-300 text-white" id="nav-logo">
+                Nha Trang<span class="text-teal-400">.</span>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-10">
+                <a href="#hero" class="nav-link text-sm font-semibold uppercase tracking-wider transition-colors duration-300 text-white" data-nav-item>Trang chủ</a>
+                <a href="#tong-quan" class="nav-link text-sm font-semibold uppercase tracking-wider transition-colors duration-300 text-white" data-nav-item>Tổng quan</a>
+                <a href="#thien-nhien" class="nav-link text-sm font-semibold uppercase tracking-wider transition-colors duration-300 text-white" data-nav-item>Khám phá</a>
+                <a href="#am-thuc" class="nav-link text-sm font-semibold uppercase tracking-wider transition-colors duration-300 text-white" data-nav-item>Trải nghiệm</a>
+                
+                <a href="#ket-luan" class="px-6 py-2.5 rounded-full bg-gradient-to-r from-sea-blue to-teal-500 text-white font-semibold text-sm hover:shadow-lg hover:shadow-teal-500/40 transform hover:-translate-y-0.5 transition-all duration-300">
+                    Bắt đầu ngay
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Icon -->
+            <div class="md:hidden cursor-pointer p-2 rounded-lg backdrop-blur-sm bg-black/10 hover:bg-black/20 transition" id="mobile-toggle">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 transition-colors duration-300 text-white" id="mobile-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div class="absolute top-full left-0 w-full bg-white shadow-xl opacity-0 invisible translate-y-[-10px] z-10" id="mobile-menu">
+            <div class="flex flex-col px-6 py-6 space-y-5 border-t border-gray-100">
+                <a href="#hero" class="text-gray-800 font-semibold hover:text-sea-blue transition">Trang chủ</a>
+                <a href="#tong-quan" class="text-gray-800 font-semibold hover:text-sea-blue transition">Tổng quan</a>
+                <a href="#thien-nhien" class="text-gray-800 font-semibold hover:text-sea-blue transition">Khám phá</a>
+                <a href="#am-thuc" class="text-gray-800 font-semibold hover:text-sea-blue transition">Trải nghiệm</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="relative h-screen flex items-center justify-center parallax-hero">
+        <div class="text-center px-6 max-w-4xl mx-auto z-10 text-white mt-16 reveal active">
+            <span class="uppercase tracking-[0.3em] text-sm md:text-base font-semibold text-tropical-yellow mb-4 block">Thành phố biển vẫy gọi</span>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight drop-shadow-lg">Tuyệt Tác Biển Xanh <br>Nha Trang</h1>
+            <p class="text-lg md:text-xl text-gray-100 mb-10 leading-relaxed font-light drop-shadow-md">
+                Nha Trang là một trong những thành phố biển đẹp nhất Việt Nam, được mệnh danh là hòn ngọc của Biển Đông. Nơi đây nổi tiếng với bãi biển dài, nước trong xanh và khí hậu dễ chịu quanh năm. Thành phố thu hút hàng triệu du khách mỗi năm nhờ vẻ đẹp quyến rũ. Với sự kết hợp hoàn hảo giữa thiên nhiên hoang sơ và nhịp sống hiện đại, Nha Trang mang đến trải nghiệm du lịch tuyệt vời cho mọi du khách.
+            </p>
+            <a href="#tong-quan" class="inline-block bg-white text-sea-blue px-8 py-3 rounded-full font-medium hover:bg-teal-50 hover:shadow-lg transition-all duration-300">
+                Bắt đầu khám phá
+            </a>
+        </div>
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white opacity-75" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- 2. TỔNG QUAN -->
+    <section id="tong-quan" class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://media.istockphoto.com/id/1783572713/photo/view-of-the-water-park-the-sea-bay-and-the-vietnamese-city-of-nha-trang-on-a-sunny-cloudy-day.jpg?s=170667a&w=0&k=20&c=bVkBp4yBAmBw88t3o8mDDQe0HGyFhPSlLf9g_7oerZo=" alt="Nha Trang city skyline" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Tổng Quan Thành Phố</h2>
+                <div class="w-16 h-1.5 bg-sea-blue rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Nha Trang thuộc tỉnh Khánh Hòa và là trung tâm chính trị, kinh tế, du lịch lớn nhất của miền Trung. Thành phố phát triển vô cùng mạnh mẽ về dịch vụ và bất động sản nghỉ dưỡng trong thập kỷ qua. Đây là nơi hội tụ hàng loạt khu vui chơi giải trí quy mô, các chuỗi khách sạn và resort cao cấp chuẩn quốc tế. Nhờ quy hoạch đồng bộ và cảnh quan ấn tượng, Nha Trang ngày càng thu hút đông đảo lượng khách quốc tế đến tham quan và lưu trú.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. VỊ TRÍ ĐỊA LÝ -->
+    <section class="py-24 px-6 bg-gradient-to-br from-blue-50 to-teal-50/30">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=1200" alt="Vietnam coast map Nha Trang" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Vị Trí Địa Lý Đắc Địa</h2>
+                <div class="w-16 h-1.5 bg-teal-500 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Nha Trang nằm e ấp ven biển Duyên hải Nam Trung Bộ, phía Đông giáp hoàn toàn với biển Đông rộng lớn. Vị trí đắc địa này giúp thành phố có lợi thế vô song về phát triển du lịch biển và kinh tế hàng hải. Ngoài ra, hệ thống giao thông tại đây vô cùng hoàn thiện bao gồm Cảng hàng không quốc tế, ga tàu hỏa Bắc Nam và mạng lưới đường cao tốc hiện đại. Điều này giúp du khách trong nước và quốc tế vô cùng dễ dàng, thuận tiện khi di chuyển đến đây.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. KHÍ HẬU -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&q=80&w=1200" alt="sunny beach Vietnam blue sky" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Khí Hậu Ôn Hòa</h2>
+                <div class="w-16 h-1.5 bg-yellow-400 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Khí hậu Nha Trang mang đặc trưng nhiệt đới gió mùa, cực kỳ ôn hòa và tràn ngập nắng ấm quanh năm. Điểm đặc biệt là nơi đây được che chắn bởi đèo Cả và đèo Cù Mông nên ít chịu ảnh hưởng của bão hơn so với nhiều khu vực miền Trung khác. Nhiệt độ trung bình luôn giữ ở mức 26-27 độ C, tạo ra điều kiện sinh thái lý tưởng cho du lịch biển. Nhờ vậy, du khách có thể tự do lên kế hoạch đến đây vào hầu hết mọi thời điểm trong năm mà không lo trở ngại thời tiết.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. THIÊN NHIÊN -->
+    <section id="thien-nhien" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://khoinguonsangtao.vn/wp-content/uploads/2022/11/anh-nha-trang-voi-bien-xanh-ngat.jpg" alt="clear water beach Vietnam tropical" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Tuyệt Tác Thiên Nhiên</h2>
+                <div class="w-16 h-1.5 bg-sea-blue rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Nha Trang nổi bật trên bản đồ du lịch thế giới với mặt biển xanh biếc, bãi cát trắng mịn và làn nước trong vắt đến đáy. Vịnh Nha Trang tự hào lọt top một trong những vịnh biển đẹp nhất toàn cầu với hệ sinh thái đại dương phong phú. Nơi đây đặc biệt sở hữu các khu bảo tồn thiên nhiên nghiêm ngặt và các đảo san hô đẹp tuyệt trần như Hòn Mun. Chắc chắn đây là điểm dừng chân lý tưởng nhất để bạn hòa mình và khám phá vẻ đẹp kỳ diệu của mẹ thiên nhiên.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. BÃI BIỂN -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1503756234508-e32369269deb?auto=format&fit=crop&q=80&w=1200" alt="Nha Trang beach coastline long" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Đường Bờ Biển Trải Dài</h2>
+                <div class="w-16 h-1.5 bg-teal-500 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Bãi biển trung tâm Nha Trang nổi tiếng khắp chốn với vẻ đẹp tự nhiên đầy sức sống, uốn lượn như một vầng trăng khuyết. Bờ biển kéo dài hàng kilomet, được giữ gìn vệ sinh sạch sẽ với những rặng dừa xanh mướt chạy dọc theo đường Trần Phú. Nước biển êm đềm, sóng vỗ nhẹ nhàng rất thích hợp để du khách thỏa sức tắm mát, tản bộ và thư giãn. Không có gì ngạc nhiên khi nơi đây luôn là điểm đến tụ tập yêu thích nhất của mọi du khách khi chiều buông.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. ĐỊA ĐIỂM DU LỊCH -->
+    <section class="py-24 px-6 bg-blue-50/50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://haycafe.vn/wp-content/uploads/2022/01/Hinh-anh-dep-o-Nha-Trang.jpg" alt="VinWonders Nha Trang cable car sea" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Điểm Đến Hấp Dẫn</h2>
+                <div class="w-16 h-1.5 bg-indigo-500 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Bên cạnh thiên nhiên, VinWonders Nha Trang là một quần thể khu vui chơi giải trí khổng lồ tọa lạc riêng biệt trên đảo Hòn Tre, nối liền bằng tuyến cáp treo vượt biển ấn tượng. Ngoài ra, thành phố còn gìn giữ Tháp Bà Ponagar, một quần thể kiến trúc Chăm Pa cổ kính mang đậm giá trị lịch sử và văn hóa tâm linh đặc sắc. Viện Hải Dương Học cũng là một điểm dừng chân lý thú với hàng ngàn mẫu vật sinh vật biển. Những địa danh mang tính biểu tượng này luôn thu hút một lượng khổng lồ khách tham quan mỗi ngày.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. ĐẢO DU LỊCH -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1544550581-5f7ceaf7f992?auto=format&fit=crop&q=80&w=1200" alt="Nha Trang island tour boat" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Quần Đảo Thơ Mộng</h2>
+                <div class="w-16 h-1.5 bg-sea-blue rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Hệ thống vịnh Nha Trang bao bọc bởi rất nhiều hòn đảo lớn nhỏ vô cùng xinh đẹp đang chờ đợi bước chân khám phá. Du khách có thể dễ dàng thuê tàu gỗ truyền thống hoặc cano siêu tốc để thực hiện các tour đảo bồng bềnh trên sóng nước. Mỗi hòn đảo như Hòn Tằm, Hòn Miễu hay Đảo Yến đều sở hữu một nét đẹp hoang sơ và các dịch vụ đặc trưng riêng biệt. Tham gia hành trình nhảy đảo (island hopping) chắc chắn là trải nghiệm phiêu lưu thú vị bậc nhất khi bạn đặt chân đến vùng biển này.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. HOẠT ĐỘNG -->
+    <section class="py-24 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=1200" alt="snorkeling coral Vietnam" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Hoạt Động Trải Nghiệm</h2>
+                <div class="w-16 h-1.5 bg-teal-500 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Các hoạt động vui chơi thể thao tại đây vô cùng phong phú, tiêu biểu là tắm biển trong xanh, lặn ngắm san hô bằng bình dưỡng khí và lái cano lướt sóng cảm giác mạnh. Ngoài ra, du khách còn có thể trải nghiệm bay dù lượn trên cao, chèo SUP hoặc tham gia các tour tiệc nổi trên biển sôi động. Đặc biệt, hoạt động ngâm mình thư giãn trong bùn khoáng nóng tự nhiên là một "đặc sản" chăm sóc sức khỏe không thể bỏ lỡ. Những hoạt động đa dạng này mang lại những kỷ niệm đáng nhớ và hoàn toàn phù hợp với mọi độ tuổi của du khách.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. ẨM THỰC -->
+    <section id="am-thuc" class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://static.vinwonders.com/2022/03/JeXWynZd-dia-diem-an-uong-nha-trang-01.jpg" alt="Vietnam seafood Nha Trang street food" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Thiên Đường Ẩm Thực</h2>
+                <div class="w-16 h-1.5 bg-yellow-500 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Nha Trang không chỉ có biển mà còn là chốn bồng lai của những tín đồ sành ăn, đặc biệt nổi tiếng với tô Bún chả cá sứa đậm đà và nguồn hải sản đánh bắt tươi sống mỗi ngày. Thế giới ẩm thực đường phố nơi đây vô cùng đa dạng, hấp dẫn với các món trứ danh như Nem nướng Ninh Hòa, Bánh căn hay Bánh xèo mực. Mức giá chi tiêu cho ẩm thực lại cực kỳ phải chăng và phù hợp với túi tiền của đại đa số mọi người. Sự phong phú trong hương vị địa phương chính là một điểm cộng lớn níu chân du khách của thành phố này.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. CON NGƯỜI -->
+    <section class="py-24 px-6 bg-orange-50/40">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://datviettour.com.vn/uploads/images/tin-tuc-SEO/mien-trung/Nha-Trang/danh-thang/lang-tram-van-ninh-nha-trang.jpg" alt="Vietnam local people smiling street" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Con Người Xứ Trầm</h2>
+                <div class="w-16 h-1.5 bg-orange-400 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Người dân vùng đất "Xứ Trầm Biển Yến" Nha Trang luôn được biết đến với nụ cười thân thiện, chân chất và lòng hiếu khách nồng hậu. Họ duy trì nhịp sống giản dị, hiền hòa, hòa quyện cùng tiếng sóng biển và chất giọng địa phương mộc mạc, gần gũi. Chính thái độ ân cần của những người bán hàng, bác lái xe hay nhân viên dịch vụ đã tạo nên cảm giác an toàn, thoải mái tối đa cho mọi người khi đến thăm. Không ít du khách đã bộc bạch rằng, họ muốn quay lại nhiều lần một phần lớn là vì cái tình ấm áp của con người nơi đây.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. KHÁCH SẠN -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200" alt="Nha Trang resort beach luxury" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Dịch Vụ Lưu Trú Đẳng Cấp</h2>
+                <div class="w-16 h-1.5 bg-sea-blue rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Với tư cách là thủ phủ du lịch, Nha Trang sở hữu cơ sở hạ tầng lưu trú khổng lồ, nổi bật với hàng loạt khách sạn cao tầng và resort hạng sang nằm dọc theo bờ biển lộng gió. Hệ thống cung cấp phòng đa dạng, trải dài từ các homestay, nhà nghỉ bình dân gọn gàng cho đến những khu nghỉ dưỡng 5 sao quốc tế siêu sang trọng. Điều này đáp ứng linh hoạt và phù hợp với nhiều ngân sách, nhu cầu khác nhau của từng nhóm khách hàng. Nhờ sự phong phú này, du khách có thể vô cùng dễ dàng lựa chọn được nơi lưu trú ưng ý nhất cho kỳ nghỉ của mình.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. GIAO THÔNG -->
+    <section class="py-24 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=1200" alt="Cam Ranh airport Vietnam" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Mạng Lưới Giao Thông</h2>
+                <div class="w-16 h-1.5 bg-slate-600 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Sân bay quốc tế Cam Ranh đóng vai trò là cửa ngõ hàng không trọng điểm, giúp kết nối nhanh chóng Nha Trang với hàng loạt tỉnh thành trong nước và nhiều quốc gia trên thế giới. Bên cạnh đó, ga tàu hỏa trung tâm nằm ngay trong lòng thành phố và hệ thống bến xe khách liên tỉnh hoạt động nhộn nhịp suốt ngày đêm. Đặc biệt, tuyến đường bộ cao tốc mới khánh thành đã rút ngắn đáng kể thời gian di chuyển từ các thành phố lớn lân cận. Việc giao thông đi lại trở nên vô cùng thuận tiện, nhanh chóng chính là một lợi thế cạnh tranh rất lớn của địa phương.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. KINH TẾ -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1480796927426-f609979314bd?auto=format&fit=crop&q=80&w=1200" alt="tourism Vietnam beach city" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Động Lực Kinh Tế</h2>
+                <div class="w-16 h-1.5 bg-blue-500 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Tại Nha Trang, du lịch và dịch vụ biển được xác định là ngành kinh tế mũi nhọn, chiếm tỷ trọng cao nhất trong cơ cấu phát triển. Lợi thế cảnh quan tuyệt mỹ đã giúp thành phố liên tục thu hút nhiều nguồn vốn đầu tư khổng lồ từ cả trong nước và quốc tế. Sự bùng nổ của các khu đô thị mới và kinh tế đêm đã góp phần mạnh mẽ vào việc thay đổi bộ mặt, nâng cao đời sống và phát triển kinh tế địa phương. Trải qua thời gian, Nha Trang đang chuyển mình mạnh mẽ và ngày càng trở nên hiện đại, sầm uất hơn bao giờ hết.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. TIỀM NĂNG -->
+    <section class="py-24 px-6 bg-teal-50/50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&q=80&w=1200" alt="Nha Trang city development skyline" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Tiềm Năng Phát Triển</h2>
+                <div class="w-16 h-1.5 bg-teal-600 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Thành phố Nha Trang đang trong giai đoạn phát triển bứt phá mạnh mẽ với tầm nhìn quy hoạch vĩ mô và bền vững. Rất nhiều dự án hạ tầng lớn, trung tâm thương mại và bến du thuyền đẳng cấp đang được đẩy nhanh tiến độ triển khai thực hiện. Thành phố hội tụ đầy đủ mọi tiềm năng cốt lõi để sớm vươn mình trở thành một đô thị du lịch sinh thái và thông minh đạt chuẩn quốc tế. Rõ ràng, đây không chỉ là điểm đến lý tưởng của hiện tại mà còn là thỏi nam châm thu hút sự quan tâm trong tương lai dài hạn.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 16. TRẢI NGHIỆM 1 NGÀY -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&q=80&w=1200" alt="Nha Trang sunset beach walking" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Trải Nghiệm 1 Ngày Hoàn Hảo</h2>
+                <div class="w-16 h-1.5 bg-orange-400 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Bắt đầu buổi sáng tràn đầy năng lượng bằng việc ngâm mình tắm biển sớm và ngắm mặt trời bình minh nhô lên trên vịnh biển lấp lánh. Khi ánh nắng lên cao, buổi trưa là thời điểm tuyệt vời nhất để ghé các quán ven biển và thưởng thức hải sản hấp nướng béo ngậy. Chiều đến, bạn có thể tham quan Tháp Bà, tắm bùn, sau đó khi màn đêm buông xuống lại thong thả tản bộ dọc quảng trường 2/4 đón gió mát và thư giãn. Một lịch trình ngày dài ở Nha Trang tuy giản dị nhưng chắc chắn sẽ mang lại cho bạn những cảm xúc rực rỡ và rất đáng nhớ.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 17. SO SÁNH -->
+    <section class="py-24 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row-reverse items-center gap-16 reveal">
+            <div class="w-full md:w-1/2 img-container">
+                <img src="https://image.tinnhanhchungkhoan.vn/1200x630/Uploaded/2025/wpxlcdjwi/2024_05_17/z5450075431032-fe6a73c63ef4d93daeb2190f0cc90513-1671.jpg" alt="Vietnam fishing village old vs city modern" class="w-full h-[400px] object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 space-y-5">
+                <h2 class="text-3xl font-bold text-slate-800">Sự Chuyển Mình Ngoạn Mục</h2>
+                <div class="w-16 h-1.5 bg-gray-500 rounded-full"></div>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Nhìn lại lịch sử cách đây không xa, trước đây Nha Trang vốn dĩ chỉ là một xóm làng chài nhỏ bé, hoang sơ rải rác những túp lều ven mép nước. Nhưng bước tới hiện tại, vùng đất này đã thay da đổi thịt, chuyển mình lột xác thành một trung tâm thành phố du lịch hiện đại, tráng lệ bậc nhất Việt Nam. Sự thay đổi sâu sắc này thể hiện rất rõ rệt qua những tòa cao ốc chọc trời và cơ sở hạ tầng giao thông khang trang mọc lên san sát. Điều này là minh chứng sống động, cho thấy một tinh thần vươn lên và sự phát triển kinh tế xã hội vô cùng mạnh mẽ.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 18. KẾT LUẬN -->
+    <section class="py-28 px-6 bg-gradient-to-t from-blue-900 to-sea-blue text-white text-center">
+        <div class="max-w-4xl mx-auto space-y-8 reveal">
+            <h2 class="text-4xl font-bold mb-6">Điểm Hẹn Tuyệt Vời</h2>
+            <div class="w-24 h-1 bg-tropical-yellow rounded-full mx-auto"></div>
+            <p class="text-xl text-blue-50 leading-relaxed font-light">
+                Tóm lại, Nha Trang thực sự là một điểm đến vô cùng lý tưởng, hội tụ đủ mọi tinh hoa cho nhu cầu du lịch khám phá và nghỉ dưỡng phục hồi năng lượng. Thành phố duyên dáng mang trong mình sự giao thoa hài hòa giữa vẻ đẹp hoang sơ tự nhiên của biển trời và nhịp sống năng động, tiện nghi hiện đại. Chắc chắn rằng, đây là một vùng đất tuyệt vời đáng để bất kỳ ai cũng phải sắp xếp trải nghiệm và cảm nhận ít nhất một lần trong đời. Mỗi du khách khi rời đi sẽ mang theo trong hành lý của mình thật nhiều nụ cười và những kỷ niệm vô giá đẹp đẽ tại nơi đây.
+            </p>
+            <div class="pt-8">
+                <div class="img-container inline-block w-full max-w-3xl border-4 border-white/20 rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1495562569060-2eec283d3391?auto=format&fit=crop&q=80&w=1200" alt="Nha Trang sunset ocean beautiful" class="w-full h-[350px] object-cover" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm">
+        <p>© 2026 Khám Phá Nha Trang. Thiết kế tối ưu cho trải nghiệm thuyết trình.</p>
+    </footer>
+
+    <!-- JavaScript for Animations and Interactions -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Intersection Observer cho hiệu ứng Fade-in (Trượt lên) khi cuộn
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15 // Kích hoạt khi 15% phần tử xuất hiện trên màn hình
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        // Tùy chọn: bỏ comment dòng dưới nếu muốn hiệu ứng chỉ chạy 1 lần
+                        // observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal');
+            revealElements.forEach(el => observer.observe(el));
+
+            // 2. Hiệu ứng Sticky Header với Glassmorphism nhẹ đi khi cuộn
+            const navbar = document.getElementById('navbar');
+            const navLogo = document.getElementById('nav-logo');
+            const navItems = document.querySelectorAll('[data-nav-item]');
+            const mobileIcon = document.getElementById('mobile-icon');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    // Trạng thái khi cuộn xuống: Thanh menu trắng trong suốt
+                    navbar.classList.remove('bg-transparent', 'py-5');
+                    navbar.classList.add('glass-nav', 'py-3');
+                    
+                    // Đổi màu logo & icon sang màu xanh/tối
+                    navLogo.classList.remove('text-white');
+                    navLogo.classList.add('text-sea-blue');
+                    
+                    mobileIcon.classList.remove('text-white');
+                    mobileIcon.classList.add('text-gray-800');
+
+                    // Đổi màu các link sang tối
+                    navItems.forEach(item => {
+                        item.classList.remove('text-white');
+                        item.classList.add('text-gray-800');
+                    });
+                } else {
+                    // Trạng thái trên cùng: Thanh menu trong suốt
+                    navbar.classList.add('bg-transparent', 'py-5');
+                    navbar.classList.remove('glass-nav', 'py-3');
+                    
+                    // Trở về màu trắng
+                    navLogo.classList.remove('text-sea-blue');
+                    navLogo.classList.add('text-white');
+                    
+                    mobileIcon.classList.remove('text-gray-800');
+                    mobileIcon.classList.add('text-white');
+
+                    navItems.forEach(item => {
+                        item.classList.remove('text-gray-800');
+                        item.classList.add('text-white');
+                    });
+                }
+            });
+
+            // 3. Xử lý Menu Mobile Toggle (Menu điện thoại)
+            const mobileToggle = document.getElementById('mobile-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileToggle.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.contains('invisible');
+                if (isHidden) {
+                    mobileMenu.classList.remove('invisible', 'opacity-0', 'translate-y-[-10px]');
+                    mobileMenu.classList.add('visible', 'opacity-100', 'translate-y-0');
+                } else {
+                    mobileMenu.classList.add('invisible', 'opacity-0', 'translate-y-[-10px]');
+                    mobileMenu.classList.remove('visible', 'opacity-100', 'translate-y-0');
+                }
+            });
+
+            // Đóng menu mobile khi click vào một link
+            const mobileLinks = mobileMenu.querySelectorAll('a');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('invisible', 'opacity-0', 'translate-y-[-10px]');
+                    mobileMenu.classList.remove('visible', 'opacity-100', 'translate-y-0');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
